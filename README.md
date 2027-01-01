@@ -1,6 +1,6 @@
 # 白色相簿 2 · 安卓直装版
 
-[进入 v0.3 下载页](https://github.com/shuchengli204-lgtm/wa2-android/releases/tag/v0.3) · [全部版本](https://github.com/shuchengli204-lgtm/wa2-android/releases)
+[进入 v0.3 下载页](https://github.com/kazusa1989528/wa2-android/releases/tag/v0.3) · [全部版本](https://github.com/kazusa1989528/wa2-android/releases)
 
 ## 下载安装包
 
